@@ -24,7 +24,7 @@ const SingleChat = () => {
 
     
     useEffect(() => {
-        dispatch(connectedUser())
+        dispatch(connectedUser(roomId))
         return () => { dispatch(disconnectedUser()) }
     }, [dispatch])
 

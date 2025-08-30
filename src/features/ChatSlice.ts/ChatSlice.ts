@@ -36,7 +36,7 @@ const MessageSlice = createSlice({
             state.messages[roomId].push(action.payload)
 
         },
-        connectedUser(state) {
+        connectedUser(state, action: PayloadAction<string>) {
             state.connected = true
         },
         disconnectedUser(state) {
